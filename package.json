@@ -1,0 +1,15 @@
+{
+  "name": "dua-hospital-website",
+  "version": "1.0.0",
+  "description": "Professional, modern website for DUA Hospital in Sangareddy, Telangana.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server ./ -p 3000 -c-1"
+  },
+  "keywords": [
+    "dua-hospital",
+    "hospital-website"
+  ],
+  "author": "DUA Hospital",
+  "license": "ISC"
+}
